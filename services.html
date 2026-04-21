@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <h1>Volunteer Connect</h1>
+        <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="register.html">Register</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Community Services</h2>
+        <p>Join hands with us to create a positive impact in the community.</p>
+
+        <div class="services-container">
+            <div class="service-card">
+                <img src="assets/food-distribution.avif" alt="Food Distribution">
+                <h3>Food Distribution</h3>
+                <p>Help distribute meals to the needy at local shelters.</p>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <img src="assets/tree-plantation.avif" alt="Tree Plantation">
+                <h3>Tree Plantation</h3>
+                <p>Contribute to a greener planet by planting trees in your city.</p>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <img src="assets/teaching.avif" alt="Teaching Kids">
+                <h3>Teaching Kids</h3>
+                <p>Help educate underprivileged children at community centers.</p>
+                <a href="#">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <img src="assets/cleaning-drive.avif" alt="Cleaning Drive">
+                <h3>Community Cleaning</h3>
+                <p>Participate in cleaning campaigns to keep our city clean.</p>
+                <a href="#">Learn More</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Volunteer Connect | Making a Difference</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const nav = document.querySelector("nav");
+            if (nav.style.display === "flex") {
+                nav.style.display = "none";
+            } else {
+                nav.style.display = "flex";
+            }
+        }
+    </script>
+</body>
+</html>
+
